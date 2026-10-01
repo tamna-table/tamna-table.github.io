@@ -32,45 +32,193 @@ const englishMenus={
  }
 };
 
-const englishNarratives={
- seongsan:{
-  title:'A taste of the Seongsan landscape.',
-  intro:['A green peak, dark rocks and a warm orange sun rising beside them. Morning in Seongsan brings the landscape of Seongsan Ilchulbong to a dessert plate. Matcha mousse forms the peak, black sesame crumble recalls volcanic stone, and a dried Hallabong slice suggests the rising sun.','The decoration may catch your eye first, but the dessert begins with the buckwheat sponge underneath. Its toasted grain flavour meets cream, the gentle bitterness of tea and the fragrance of citrus. As you shape a scene from Jeju, you also bring these distinct flavours together.'],
-  stories:[
-   {name:'Buckwheat',sub:'From the everyday Jeju table to the base of a dessert',text:'In Jeju, buckwheat is used to make bingtteok: a thin pancake wrapped around a radish filling. It belongs to everyday meals as much as to the white flower fields seen along the road. Here, we bake it into a sponge rather than a pancake, finding another way to enjoy the same grain.',use:'Buckwheat flour goes into the batter for the sponge at the base. Try a little cream on its own, then take a spoonful with the sponge underneath. Notice the difference in flavour and texture.'},
-   {name:'Matcha and black sesame',sub:'A soft green peak and a scattering of crisp dark stones',text:'In the tea fields of Jeju, low green hedges sit beside dark stone walls. Morning in Seongsan echoes that contrast with matcha and black sesame. On the plate, one melts softly while the other crumbles as you bite.',use:'Matcha is blended into a creamy mousse and shaped into a small peak. Black sesame is baked into a crumble and scattered over the surface. The tea’s mild bitterness and the sesame’s toasted flavour bring out the contrast between smooth and crisp.'},
-   {name:'Hallabong citrus',sub:'A touch of orange to complete the morning',text:'Stand a citrus slice between the green and black, and the scene begins to change. Hallabong is a citrus fruit commonly associated with Jeju. Here it suggests the Seongsan sunrise while adding a fresh fragrance alongside the tea and grain.',use:'A thin layer of Hallabong jam goes over the sponge, and a dried Hallabong slice finishes the top. The jam adds a bright layer beside the cream; the dried slice contributes both shape and aroma.'}
-  ],
-  plate:[['The base','Buckwheat sponge','A soft base baked with buckwheat flour, carrying the flavour of toasted grain.'],['In between','Hallabong jam · Whipped cream','Thin layers of jam and cream connect the sponge with the flavours above.'],['The surface','Black sesame crumble','Crisp pieces resembling dark stones add texture to the soft layers.'],['The finishing touch','Matcha mousse · Hallabong','A green peak and an orange sun complete the Seongsan scene.']],
-  taste:'Begin with the aroma of the matcha mousse, then scoop down to include the buckwheat sponge. Different combinations of layers reveal different flavours within the same dessert.',
-  detailAlt:'Small white buckwheat flowers among green leaves',detailCaption:'Buckwheat · From small flowers to a fragrant sponge.',
-  source:[['Jeju Tourism Organization · Buckwheat and bingtteok (Korean)'],['Jeju Tourism Organization · Tea fields in Jeju (Korean)']]
- },
- gujwa:{
-  title:'A little reminder of the carrot fields of Gujwa.',
-  intro:['A field beyond a stone wall, recreated on a small tart. Pipe the carrot cream cheese frosting in a swirl, then scatter black sesame crumble over one side to make a patch of soil. Plant the carrot cookies and place the dol hareubang, Jeju’s stone grandfather figure, beside them to complete Afternoon in Gujwa.','The carrot is more than a decoration. As a purée, it goes into both the almond filling inside the tart and the cream cheese frosting on top. One part is baked; the other stays cool and soft. The same ingredient offers two different experiences.'],
-  stories:[
-   {name:'Carrot',sub:'From a root beneath the soil to two kinds of filling',text:'Afternoon in Gujwa begins with the image of Gujwa’s carrot fields. Above ground, you see the leaves; after harvest, the colour and texture of the root appear. We turn the carrot into a fine purée so that its colour and flavour remain even when its shape has changed.',use:'Carrot purée is mixed into both the almond filling and the cream cheese frosting. The almond filling bakes inside the tart shell. The frosting is piped on only after the tart has cooled.'},
-   {name:'Almond and cream cheese',sub:'Two different ways to bring out the carrot',text:'The ingredients around the carrot matter too. Almond brings the warmth of toasted nuts, while cream cheese adds softness and a gentle tang. Their role is to help the carrot taste its best, rather than to stand for a particular part of the Jeju landscape.',use:'The almond filling is baked with carrot purée inside the tart. Carrot cream cheese frosting is piped in a swirl on top, with lemon juice and zest adding a fresh note.'},
-   {name:'Black sesame and little cookies',sub:'A field you can eat',text:'The crumble scattered over one side becomes soil, and the carrot cookies become the crop. A small dol hareubang stands beside them as if watching over the field. These final touches give the Jeju landscape a playful, edible form.',use:'Scatter black sesame crumble over the frosting, then add the carrot cookies, dol hareubang cookie and pecans. Their crispness brings another texture to the soft cream cheese frosting.'}
-  ],
-  plate:[['The base','Tart shell','Dough is fitted to the tin and baked into a crisp shell for the filling.'],['Inside','Carrot almond filling','Carrot purée is mixed into the almond filling and baked inside the shell.'],['On top','Carrot cream cheese frosting','Piped in a swirl once the tart has cooled completely.'],['The little field','Black sesame · Cookies · Pecans','The finishing touches add the shapes of soil and carrots, and a crisp bite.']],
-  taste:'Try a little frosting first, then cut a bite that includes the shell and almond filling. Notice how the same carrot tastes different in the soft frosting and the baked filling.',source:[]
- },
- halla:{
-  title:'Forest colours and the aroma of mushrooms.',
-  intro:['Forest of Halla is a savoury quiche. Brown shiitake, green broccoli and golden pastry sit together in colours that recall the trees and shade of Hallasan. Alongside its finished appearance, this dish invites you to notice the mushrooms’ texture and the aroma that develops in the oven.','Shiitake is at the heart of the filling. Place it among the onion, bacon and vegetables, then pour over the egg and cream mixture and bake. The result is crisp around the edges and soft within: a quiche to enjoy as a meal.'],
-  stories:[
-   {name:'Shiitake mushrooms',sub:'Textures and aromas that bring the woods to mind',text:'Shiitake can be cultivated on logs. That connection between wood and mushroom is where this dish’s forest story begins. Look at the cap, then turn it over to see the fine gills beneath. Its texture is quite different from smooth cream or finely milled flour.',use:'Cut the shiitake into pieces that are comfortable to eat, then place them in the pastry with onion, bacon and vegetables. Keeping their shape means you can still find the mushrooms in a slice of the finished quiche and enjoy their texture.'},
-   {name:'Vegetables and bacon',sub:'Colours from the forest, flavours for a meal',text:'Green broccoli and brown shiitake are dotted with red cherry tomatoes. These ingredients are chosen for the colours and flavours they bring alongside the mushrooms; they are not all presented as Jeju specialities.',use:'Prepare the onion, broccoli, cherry tomatoes and bacon, then distribute them evenly through the shell. Each slice should bring together mushrooms and vegetables.'},
-   {name:'Savoury custard and pastry',sub:'Bringing separate ingredients into one slice',text:'Quiche is made by pouring an egg-based custard around a filling and baking it in pastry. In the oven, the separate mushrooms and vegetables become a slice you can cut and share. The contrast between the crisp edge and soft centre is part of its appeal.',use:'Mix eggs with cream, milk and Parmesan, pour the mixture around the filling, then add cheese and bake. The pastry is baked first, then returned to the oven with its filling.'}
-  ],
-  plate:[['The base','Pre-baked pastry','Bake the pastry shell before adding the filling.'],['Inside','Shiitake · Vegetables · Bacon','Keep the mushrooms’ shape and the ingredients’ individual colours.'],['Bringing it together','Eggs · Cream · Milk','Pour between the ingredients so the filling sets softly as it bakes.'],['To finish','Cheese and the heat of the oven','A golden surface and a rich, savoury aroma.']],
-  taste:'Cut a slice and look for the shiitake inside. Try the crisp edge together with the soft custard centre to notice the mushrooms’ texture more clearly.',
-  source:[['Jeju Agricultural Research and Extension Services · Log-grown shiitake (Korean)']]
- }
+const englishNarratives = {
+  "seongsan": {
+    "title": "A morning that begins with a seed.",
+    "intro": [
+      "A little dessert takes the shape of sunrise beside Seongsan Ilchulbong. Matcha mousse forms the green peak, black sesame crumble the dark stones, and dried Hallabong citrus the orange sun. Look beneath them and there is a thin buckwheat sponge. A grain long familiar at Jeju tables holds up the whole scene.",
+      "Buckwheat fields and tea gardens follow different rhythms on the same island. Buckwheat flowers and sets seed, completing a season’s crop; tea bushes stay in the ground to put out new leaves. Today we bake the grain and fold matcha, made from tea leaves, into cream. Each spoonful brings a little toasted grain, then the gentle bitterness of tea."
+    ],
+    "stories": [
+      {
+        "name": "Buckwheat",
+        "sub": "A season in the field, a place at the table",
+        "text": "With its short growing season, buckwheat can fit between other crops. Jeju grows varieties suited to spring and autumn and has become one of Korea’s main producing regions. Cool weather, ground that drains well and insects carrying pollen between flowers all help the seeds to set. The harvest also becomes bingtteok, a thin buckwheat pancake wrapped around cooked radish. Behind the white flowers are ordinary days of tending fields and making meals.",
+        "use": "We mix buckwheat flour into the batter and bake a thin sponge. Taste a small piece before adding cream to get to know the grain. Then, in the finished dessert, scoop right down to the base: its toasted flavour lingers beneath the soft mousse."
+      },
+      {
+        "name": "Matcha and black sesame",
+        "sub": "The light and shade around a tea leaf",
+        "text": "Jeju’s mild climate and volcanic soil are part of the setting for its tea gardens. Pores in the soil allow water and air to move; clouds and mist over the island’s foothills change the light reaching the leaves. Growers also tend that light. In Jeju, shade netting is used for tea destined for green tea powder. The low rows of green reflect both the growing conditions and the work of watching the leaves and choosing when to pick them.",
+        "use": "Here, matcha becomes a mousse shaped into a green peak. Its gentle bitterness remains noticeable in the cream. A scattering of black sesame crumble recalls the dark volcanic stone and adds a toasted, crisp bite alongside the smooth mousse."
+      },
+      {
+        "name": "Hallabong citrus",
+        "sub": "A slice of citrus, a little fragrance",
+        "text": "Hallabong is a citrus fruit closely associated with Jeju. Its orange colour becomes the Seongsan sun on this plate, but we want to keep its fragrance too. Cooked into jam or dried in thin slices, the same fruit takes on different forms. You see a small sunrise and taste citrus between the tea and grain.",
+        "use": "We spread a thin layer of Hallabong jam over the sponge and stand a dried slice beside the mousse. The jam brings brightness to the cream. Before tasting the dried slice, bring it a little closer and notice its scent."
+      }
+    ],
+    "plate": [
+      [
+        "The base",
+        "Buckwheat sponge",
+        "A soft base baked with buckwheat flour, carrying the flavour of toasted grain."
+      ],
+      [
+        "In between",
+        "Hallabong jam · Whipped cream",
+        "Thin layers of jam and cream connect the sponge with the flavours above."
+      ],
+      [
+        "The surface",
+        "Black sesame crumble",
+        "Crisp pieces resembling dark stones add texture to the soft layers."
+      ],
+      [
+        "The finishing touch",
+        "Matcha mousse · Hallabong",
+        "A green peak and an orange sun complete the Seongsan scene."
+      ]
+    ],
+    "taste": "Begin with the aroma of the matcha mousse, then scoop down to include the buckwheat sponge. Different combinations of layers reveal different flavours within the same dessert.",
+    "detailAlt": "Small white buckwheat flowers among green leaves",
+    "detailCaption": "Buckwheat · From small flowers to a fragrant sponge.",
+    "source": [
+      [
+        "Rural Development Administration · Growing buckwheat (Korean)"
+      ],
+      [
+        "Jeju Agricultural Research and Extension Services · Spring and autumn buckwheat (Korean)"
+      ],
+      [
+        "Jeju Tourism Organization · Buckwheat and bingtteok (Korean)"
+      ],
+      [
+        "Osulloc · The setting of Jeju tea gardens (Korean)"
+      ],
+      [
+        "Jeju Agricultural Research and Extension Services · Shade cultivation for powdered tea (Korean)"
+      ]
+    ]
+  },
+  "gujwa": {
+    "title": "Bringing up the colour beneath the soil.",
+    "intro": [
+      "Walking past a carrot field in Gujwa, you see the leaves first. The familiar orange stays underground until harvest. Sown in summer and tended into winter, these roots are where Afternoon in Gujwa begins: cutting a carrot, cooking it, making a purée and mixing it into cream.",
+      "The purée goes into both the almond filling inside the tart and the cream cheese frosting above it. One is baked; the other stays cool and soft. Even as we plant little carrot cookies in black sesame soil, it is the same root that runs through the dessert."
+    ],
+    "stories": [
+      {
+        "name": "Carrot",
+        "sub": "Volcanic ash soil and a winter crop",
+        "text": "Gujwa’s carrots grow in volcanic ash soil, in a climate that allows outdoor cultivation through winter. Their long roots need deeply worked ground and enough moisture, without water standing around them. In Jeju, the crop is sown in summer and harvested from winter into early spring. Behind its vivid colour and tender flesh is a season of growers caring for soil and water. Hold a carrot in your hand and that hidden part of the field becomes something you can touch.",
+        "use": "We cook the carrots and blend them into a fine purée, then divide it between the almond filling and cream cheese frosting. The filling bakes inside the shell; the frosting goes on once the tart is completely cool. The root’s shape is gone, but its pale orange colour and flavour remain in both layers."
+      },
+      {
+        "name": "Almond and cream cheese",
+        "sub": "Toasted almond and a little tang",
+        "text": "Once carrot is folded into a filling, it can take a moment to recognise its flavour. Toasted almond may come first, followed by the tang of cream cheese. Taste the two fillings separately, then together, and notice how the carrot changes with each companion. This is a tart for finding small differences as you eat.",
+        "use": "Ground almonds go into the pastry and the filling. On top, we pipe the carrot cream cheese frosting in a swirl. A little lemon zest in the almond filling and lemon juice in the frosting add fragrance and acidity."
+      },
+      {
+        "name": "Black sesame and little cookies",
+        "sub": "The last few touches to a little field",
+        "text": "Scatter black sesame crumble over one side and a patch of earth appears beside the orange cream. Planting the carrot cookies and placing a dol hareubang, Jeju’s stone grandfather figure, is a way to remember Gujwa. The spacing can vary; a cookie may lean a little. Each person makes a different field, with a connection to the carrot they started with.",
+        "use": "Place the carrot cookies, dol hareubang cookie and pecans over the sesame crumble. Look at the finished scene, then take some frosting and decoration together. The soft carrot cream gives way to crisp biscuit and nuts."
+      }
+    ],
+    "plate": [
+      [
+        "The base",
+        "Tart shell",
+        "Dough is fitted to the tin and baked into a crisp shell for the filling."
+      ],
+      [
+        "Inside",
+        "Carrot almond filling",
+        "Carrot purée is mixed into the almond filling and baked inside the shell."
+      ],
+      [
+        "On top",
+        "Carrot cream cheese frosting",
+        "Piped in a swirl once the tart has cooled completely."
+      ],
+      [
+        "The little field",
+        "Black sesame · Cookies · Pecans",
+        "The finishing touches add the shapes of soil and carrots, and a crisp bite."
+      ]
+    ],
+    "taste": "Try a little frosting first, then cut a bite that includes the shell and almond filling. Notice how the same carrot tastes different in the soft frosting and the baked filling.",
+    "source": [
+      [
+        "Gujwa Agricultural Cooperative · Carrots, soil and cultivation (Korean)"
+      ],
+      [
+        "Jeju Agricultural Research and Extension Services · Carrot growth and water management (Korean)"
+      ]
+    ]
+  },
+  "halla": {
+    "title": "From wood to a warm slice.",
+    "intro": [
+      "Thinking of Hallasan’s forest, we picture the wood and shade beneath the green leaves. Jeju’s tradition of growing shiitake on logs connects that setting with food. The fungus spreads through the wood before the mushrooms appear, and the grower waits. Forest of Halla is a savoury quiche that begins with this relationship.",
+      "Before cutting a shiitake, turn its cap over. Look at the close-set gills, feel its springiness and notice its scent. Then arrange it with vegetables inside the pastry, pour in the custard and bake. The warm aroma when the oven opens is part of the forest we want you to encounter here."
+    ],
+    "stories": [
+      {
+        "name": "Shiitake mushrooms",
+        "sub": "The growth you cannot see inside the wood",
+        "text": "A shiitake begins with fungal threads, called mycelium, inside wood. In log cultivation, growers introduce the fungus into oak and other suitable timber, then wait for it to spread. They provide shade and airflow and watch the moisture so the wood does not dry out. This way of growing, practised in Jeju too, calls for attention to the conditions around the logs. Before a mushroom can be seen, much of its growing has already happened inside.",
+        "use": "Cut the shiitake into pieces that keep their shape and bite. Spread them among the onion, bacon and vegetables, then pour over the custard. You can still find them in the cut face of the baked quiche. Take your time with a piece of mushroom inside the soft filling."
+      },
+      {
+        "name": "Vegetables and bacon",
+        "sub": "Forest colours, flavours to eat together",
+        "text": "Green broccoli sits beside brown shiitake, with red cherry tomatoes in between. The arrangement recalls a forest, but as you eat, each ingredient has its own part: the bite of mushroom, a little juicy tomato, the saltiness of bacon. Shiitake stays at the centre while the flavours change from mouthful to mouthful.",
+        "use": "Distribute the onion, broccoli, cherry tomatoes and bacon through the pastry shell rather than piling them in one place. Each slice should contain both mushrooms and vegetables."
+      },
+      {
+        "name": "Savoury custard and pastry",
+        "sub": "Becoming a slice in the oven",
+        "text": "The custard fills the spaces between mushrooms and vegetables. In the oven it sets softly, while the pastry edges turn golden. Ingredients prepared separately become something you can cut and share. Taste the crisp edge with the moist centre to notice the springiness of the shiitake.",
+        "use": "Pre-bake the shell, add the filling and pour in a mixture of eggs, cream, milk and Parmesan. Add cheese and return it to the oven. The mushrooms and vegetables sit in soft custard, surrounded by crisp pastry."
+      }
+    ],
+    "plate": [
+      [
+        "The base",
+        "Pre-baked pastry",
+        "Bake the pastry shell before adding the filling."
+      ],
+      [
+        "Inside",
+        "Shiitake · Vegetables · Bacon",
+        "Keep the mushrooms’ shape and the ingredients’ individual colours."
+      ],
+      [
+        "Bringing it together",
+        "Eggs · Cream · Milk",
+        "Pour between the ingredients so the filling sets softly as it bakes."
+      ],
+      [
+        "To finish",
+        "Cheese and the heat of the oven",
+        "A golden surface and a rich, savoury aroma."
+      ]
+    ],
+    "taste": "Cut a slice and look for the shiitake inside. Try the crisp edge together with the soft custard centre to notice the mushrooms’ texture more clearly.",
+    "source": [
+      [
+        "Jeju Agricultural Research and Extension Services · Log-grown shiitake (Korean)"
+      ],
+      [
+        "KNN · Shiitake cultivation around Hallasan, past and present (Korean)"
+      ]
+    ]
+  }
 };
-
 const sharedEnglish={
  '자연에서,<br>한 접시로.':'From nature,<br>to the table.',
  '숲에서 만나던 제주를<br>오늘은 눈앞의 재료에서 느껴봅니다.':'Discover a little of Jeju’s nature<br>in the ingredients before you.',
