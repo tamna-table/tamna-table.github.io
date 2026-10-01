@@ -43,7 +43,7 @@ for(const defaultLang of ['ko','zh-CN','en']){
     assert.equal(missed,null,'Untranslated Korean: '+JSON.stringify(missed));
     assert.ok(nodes['tagline'].innerHTML.includes(language==='en'?'Jeju':'济州'));
     assert.ok(!/[가-힣]/.test(logo.alt));
-    if(key==='halla')assert.ok(content.includes(language==='en'?'Original recipe PDF (Korean)':'查看原配方 PDF（韩文）'));
+    assert.ok(!/halla-recipe|recipe-download|180°C|25 minutes|25分钟|3 eggs|3个鸡蛋/.test(content));
    }else{
     assert.ok(content.includes('한라의 숲'));
     assert.ok(nodes['tagline'].innerHTML.includes('제주'));
@@ -77,6 +77,7 @@ for(const lang of ['ko','zh','en']){
  template=template.replace(/<nav id="language-nav"[^>]*>[\s\S]*?<\/nav>/,()=>'<nav id="language-nav" aria-label="'+(lang==='zh'?'选择语言':lang==='en'?'Choose language':'언어 선택')+'">'+nodes['language-nav'].innerHTML+'</nav>');
  template=template.replace(/<title>[^<]*<\/title>/,()=>'<title>'+context.document.title+'</title>');
  if(lang!=='ko')fs.writeFileSync(path.join(root,lang+'.html'),template);
+ if(process.argv.includes('--web'))continue;
  const output=embed(template)
   .replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+embed(css)+'</style>')
   .replace('<script src="english.js" defer></script>','')
@@ -91,4 +92,5 @@ for(const lang of ['ko','zh','en']){
   fs.writeFileSync(path.resolve(root,'../tamna-canva-layout.html'),staticLayout);
  }
 }
-console.log('PASS: Korean/Chinese/English routes and switches, translated copy/alt text, recipes, photos, mobile rules, three embedded previews.');
+console.log('PASS: Korean/Chinese/English routes, language switches, translated copy, four class steps, recipe exposure removal and web entry pages.');
+
