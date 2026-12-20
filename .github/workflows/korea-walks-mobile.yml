@@ -1,0 +1,59 @@
+name: Korea walks mobile smoke test
+on:
+  push:
+    paths: ['korea-walks/index.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --prefix "$RUNNER_TEMP/test" playwright@1.56.1
+      - name: Test published site on mobile Chrome
+        run: |
+          cd "$RUNNER_TEMP/test"
+          node <<'JS'
+          const {chromium}=require('playwright'),assert=require('node:assert')
+          ;(async()=>{
+            const browser=await chromium.launch({channel:'chrome'})
+            try {
+              const p=await browser.newPage({isMobile:true,hasTouch:true,viewport:{width:390,height:844}})
+              p.setDefaultTimeout(8000)
+              p.on('pageerror',e=>console.error(e.message))
+              for(let n=0;n<20;n++){
+                await p.goto('https://tamna-table.github.io/korea-walks/?check='+Date.now(),{waitUntil:'domcontentloaded'})
+                if(await p.locator('#journey').count())break
+                await p.waitForTimeout(6000)
+              }
+              await p.waitForSelector('.leaflet-tile-loaded')
+              for(let i=0;i<6;i++){
+                await p.setViewportSize({width:[320,360,390,412,430,375][i],height:800})
+                await p.locator('#tabs button').nth(i).tap()
+                await p.waitForTimeout(450)
+                const count=await p.locator('article').count()
+                assert(count>2 && count===await p.locator('.leaflet-marker-icon').count())
+                assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
+                await p.locator('article button').first().tap()
+                await p.waitForSelector('.leaflet-popup')
+                await p.locator('.leaflet-popup-close-button').tap()
+                await p.locator('.leaflet-marker-icon').first().tap()
+                for(const domain of ['map.naver.com','www.google.com']){
+                  const link=p.locator('.leaflet-popup a[href*="'+domain+'"]').first()
+                  const next=p.waitForEvent('popup')
+                  await link.tap()
+                  const page=await next
+                  await page.waitForLoadState('domcontentloaded',{timeout:7000}).catch(()=>{})
+                  console.log(i,domain,page.url().slice(0,85))
+                  assert(page.url().startsWith('https://'))
+                  await page.close()
+                }
+                console.log('passed',i,count)
+              }
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1})
+          JS
