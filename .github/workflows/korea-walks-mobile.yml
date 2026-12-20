@@ -1,7 +1,7 @@
 name: Korea walks mobile smoke test
 on:
   push:
-    paths: ['korea-walks/index.html']
+    paths: ['.github/workflows/korea-walks-mobile.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
           ;(async()=>{
             const browser=await chromium.launch({channel:'chrome'})
             try {
-              const p=await browser.newPage({isMobile:true,hasTouch:true,viewport:{width:390,height:844}})
+              const p=await browser.newPage({userAgent:'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36',isMobile:true,hasTouch:true,viewport:{width:390,height:844}})
               p.setDefaultTimeout(8000)
               p.on('pageerror',e=>console.error(e.message))
               for(let n=0;n<20;n++){
@@ -31,9 +31,12 @@ jobs:
                 await p.waitForTimeout(6000)
               }
               await p.waitForSelector('.leaflet-tile-loaded')
-              for(let i=0;i<6;i++){
-                await p.setViewportSize({width:[320,360,390,412,430,375][i],height:800})
-                await p.locator('#tabs button').nth(i).tap()
+              p.context().on('response',r=>{if(r.request().isNavigationRequest())console.log('HTTP',r.status(),r.url().slice(0,85))})
+              p.context().on('requestfailed',r=>{if(r.isNavigationRequest())console.log('failed',r.url().slice(0,80),r.failure())})
+              for(let i=0;i<7;i++){
+                await p.setViewportSize({width:[320,360,390,412,430,375,390][i],height:800})
+                await p.locator('#tabs button').nth(Math.min(i,5)).tap()
+                if(i===6)await p.locator('#journey button').last().tap()
                 await p.waitForTimeout(450)
                 const count=await p.locator('article').count()
                 assert(count>2 && count===await p.locator('.leaflet-marker-icon').count())
@@ -45,12 +48,20 @@ jobs:
                 for(const domain of ['map.naver.com','www.google.com']){
                   const link=p.locator('.leaflet-popup a[href*="'+domain+'"]').first()
                   const next=p.waitForEvent('popup')
+                  const req=p.context().waitForEvent('request',r=>r.isNavigationRequest()&&r.url().startsWith('https://'+domain+'/'))
                   await link.tap()
-                  const page=await next
+                  const page=await next;assert((await req).url()===await link.getAttribute('href'))
                   await page.waitForLoadState('domcontentloaded',{timeout:7000}).catch(()=>{})
                   console.log(i,domain,page.url().slice(0,85))
-                  assert(page.url().startsWith('https://'))
+                  await page.waitForTimeout(500)
                   await page.close()
+                }
+                for(let j=0;j<count;j++){
+                  await p.locator('article button').nth(j).tap()
+                  await p.waitForTimeout(310)
+                  const popup=p.locator('.leaflet-popup')
+                  assert(await popup.locator('strong').innerText()===await p.locator('.leaflet-marker-icon').nth(j).getAttribute('title'))
+                  assert((await popup.locator('a[href^="nmap:"]').getAttribute('href')).includes('dlat='))
                 }
                 console.log('passed',i,count)
               }
